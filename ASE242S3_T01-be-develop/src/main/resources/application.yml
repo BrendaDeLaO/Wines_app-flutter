@@ -1,0 +1,41 @@
+server:
+  port: ${PORT:8085}  # Puerto por defecto si no se configura PORT
+  servlet:
+    context-path: /   # Opcional, define el contexto base de la API
+
+spring:
+  datasource:
+    # Conexión a SQL Server (local o Docker)
+    url: ${DB_URL:jdbc:sqlserver://localhost:1433;databaseName=Wines;encrypt=true;trustServerCertificate=true}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:Wines123!}
+    driver-class-name: ${DB_DRIVER:com.microsoft.sqlserver.jdbc.SQLServerDriver}
+
+  jpa:
+    database-platform: org.hibernate.dialect.SQLServerDialect
+    hibernate:
+      ddl-auto: none  # No cambia la estructura de la BD
+    show-sql: true     # Muestra consultas SQL
+    properties:
+      hibernate:
+        format_sql: true
+
+  sql:
+    init:
+      mode: never
+      schema-locations: classpath:sql/db.sql  # Ruta del archivo SQL si lo usas
+
+  jackson:
+    serialization:
+      indent-output: true  # JSON formateado (más legible en respuestas API)
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html   # URL Swagger: http://localhost:8085/swagger-ui.html
+
+app:
+  base-url: ${SERVER_URL:http://localhost:8085}

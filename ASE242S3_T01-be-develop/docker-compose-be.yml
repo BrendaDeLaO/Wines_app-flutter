@@ -1,0 +1,34 @@
+# docker-compose -f docker-compose-be.yml up -d
+# docker-compose -f docker-compose-be.yml down
+
+version: '3'
+
+
+services:
+  backend:
+    container_name: backend
+    image: saoriapaza/back-end:1.0
+    ports:
+      - "8085:8085"
+    environment:
+      - DB_URL=jdbc:sqlserver://sqlserver:1433;databaseName=Wines;encrypt=true;trustServerCertificate=true
+      - DB_USERNAME=sa
+      - DB_PASSWORD=Wines123!
+      - DB_DRIVER=com.microsoft.sqlserver.jdbc.SQLServerDriver
+      - SERVER_URL=http://localhost:8085
+    depends_on:
+      - sqlserver
+
+  sqlserver:
+    container_name: sqlserver
+    image: saoriapaza/sql-server:2022
+    ports:
+      - "1433:1433"
+    environment:
+      SA_PASSWORD: "Wines123!"
+      ACCEPT_EULA: "Y"
+    volumes:
+      - sql_data:/var/opt/mssql
+
+volumes:
+  sql_data:

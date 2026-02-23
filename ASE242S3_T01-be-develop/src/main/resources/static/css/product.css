@@ -1,0 +1,214 @@
+/* Estilos para la tabla de productos, manteniendo el mismo diseño de cliente */
+
+/* Contenedor principal de la tabla */
+.data-table-container {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+/* Tabla base */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.data-table th,
+.data-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.data-table th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.data-table td {
+    color: var(--text-color);
+    vertical-align: middle;
+}
+
+.data-table tr:hover {
+    background-color: var(--background-color);
+}
+
+/* Estilos para el contenedor de búsqueda y los botones de acción */
+.header-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-container input,
+.search-container select {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg-color);
+    color: var(--text-color);
+    font-size: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.search-container input::placeholder {
+    color: var(--secondary-text-color);
+}
+
+.search-container input:focus,
+.search-container select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(92, 14, 22, 0.71); /* Sombra de color vino */
+}
+
+/* Botones de acción en la tabla y en la cabecera */
+.btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.8rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #ef9c9c;
+    padding: 10px 15px;
+    font-size: 1rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-color);
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.btn-edit:hover {
+    background-color: #e0ac00;
+}
+
+.btn-delete {
+    background-color: var(--accent-red);
+    color: #fff;
+    margin-left: 5px;
+}
+
+.btn-delete:hover {
+    background-color: #b71c1c;
+}
+
+.btn-restore {
+    background-color: var(--accent-green);
+    color: #ffffff;
+    margin-left: 5px;
+}
+
+.btn-restore:hover {
+    background-color: #1a7e0f;
+}
+
+/* Indicadores de estado */
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status.activo {
+    background-color: var(--accent-green);
+    color: #fff;
+}
+
+.status.inactivo {
+    background-color: var(--accent-red);
+    color: #fff;
+}
+
+/* Estilos de la ventana modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: var(--card-bg-color);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    color: var(--text-color);
+}
+
+.close-btn {
+    color: var(--secondary-text-color);
+    font-size: 2rem;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: var(--text-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px var(--primary-color);
+}

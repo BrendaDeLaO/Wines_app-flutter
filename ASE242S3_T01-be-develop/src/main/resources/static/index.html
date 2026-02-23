@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodega D'la Cruz - Panel de Control Ejecutivo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍇</text></svg>">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo-container">
+            <h1 class="logo">🍇 Bodega D'la Cruz</h1>
+        </div>
+       <ul class="menu-list">
+    <li><a href="index.html"><span class="icon">🏠</span> Dashboard</a></li>
+    <li><a href="customer.html"><span class="icon">👤</span> Clientes</a></li>
+    <li><a href="product.html"><span class="icon">🍷</span> Productos</a></li>
+    <li><a href="/tastingevents.html"><span class="icon">🎭</span> Eventos</a></li> <!-- Cambio aquí -->
+    <li><a href="#"><span class="icon">🏷️</span> Categorías</a></li>
+    <li><a href="#"><span class="icon">🛒</span> Ventas</a></li>
+    <li><a href="#"><span class="icon">📅</span> Reservas</a></li>
+    <li><a href="#"><span class="icon">📊</span> Reportes</a></li>
+    <li><a href="#"><span class="icon">⚙️</span> Configuración</a></li>
+</ul>
+    </div>
+    <div class="main-content">
+        <header class="navbar">
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+            <h1 class="page-title">Panel de Control Ejecutivo</h1>
+        </header>
+
+        <section class="dashboard">
+            <div class="card-container">
+                <div class="card card-sales">
+                    <div class="card-header">
+                        <span class="card-title">Ventas del mes</span>
+                        <span class="icon-dollar">💰</span>
+                    </div>
+                    <div class="card-content">
+                        <h2 class="main-value">$35,420</h2>
+                        <p class="subtitle">+12% desde el mes pasado</p>
+                    </div>
+                </div>
+                <div class="card card-reservations">
+                    <div class="card-header">
+                        <span class="card-title">Reservas activas</span>
+                        <span class="icon-person">👥</span>
+                    </div>
+                    <div class="card-content">
+                        <h2 class="main-value">27</h2>
+                        <p class="subtitle">Para esta semana</p>
+                    </div>
+                </div>
+                <div class="card card-stock">
+                    <div class="card-header">
+                        <span class="card-title">Alerta de stock</span>
+                        <span class="icon-alert">⚠️</span>
+                    </div>
+                    <div class="card-content">
+                        <h2 class="main-value-red">Pisco Premium</h2>
+                        <p class="subtitle">Requiere reposición urgente</p>
+                    </div>
+                </div>
+                <div class="card card-event">
+                    <div class="card-header">
+                        <span class="card-title">Próximo evento</span>
+                        <span class="icon-calendar">🗓️</span>
+                    </div>
+                    <div class="card-content">
+                        <h2 class="main-value">15/05/2025</h2>
+                        <p class="subtitle">Cata de vinos premium</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-sections">
+                <div class="section-card sales-summary">
+                    <h3>📊 Resumen de Ventas por Categoría</h3>
+                    <ul class="sales-list">
+                        <li>🍷 Vinos Tintos Premium <span class="amount">$18,500</span></li>
+                        <li>🥃 Piscos Artesanales <span class="amount">$12,300</span></li>
+                        <li>🍯 Cremas y Licores <span class="amount">$4,620</span></li>
+                        <li>🍾 Espumantes y Champagne <span class="amount">$8,750</span></li>
+                    </ul>
+                </div>
+                <div class="section-card upcoming-events">
+                    <h3>🎭 Próximos Eventos Exclusivos</h3>
+                    <ul class="event-list">
+                        <li>
+                            <div>
+                                <span><strong>Cata de Vinos Premium</strong></span>
+                                <span class="event-date">15 de Mayo, 2025 - 19:00 hrs</span>
+                            </div>
+                            <span class="status confirmed">Confirmado</span>
+                        </li>
+                        <li>
+                            <div>
+                                <span><strong>Tour Gastronómico</strong></span>
+                                <span class="event-date">22 de Mayo, 2025 - 16:00 hrs</span>
+                            </div>
+                            <span class="status pending">Pendiente</span>
+                        </li>
+                        <li>
+                            <div>
+                                <span><strong>Maridaje Ejecutivo</strong></span>
+                                <span class="event-date">28 de Mayo, 2025 - 20:00 hrs</span>
+                            </div>
+                            <span class="status confirmed">Confirmado</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="js/menu.js"></script>
+    <script src="js/panel.js"></script>
+</body>
+</html>
